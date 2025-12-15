@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\assets\\script\\elavetorconrtol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\elavetorconrtol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\assets\\script\\characterswitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\characterswitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|d:\\unity_hub\\gamejam\\gamejam_level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\test\\assets\\ui\\scripts\\backgroundmusicmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\ui\\scripts\\backgroundmusicmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|d:\\unity_hub\\gamejam\\gamejam_level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\test\\assets\\ui\\scripts\\levelselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\ui\\scripts\\levelselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\assets\\script\\lifttrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\lifttrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\assets\\ui\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\ui\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\assets\\script\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\assets\\script\\rotationonconditions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\rotationonconditions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\assets\\ui\\scripts\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\ui\\scripts\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\assets\\script\\windmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\windmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\assets\\script\\tirdpersoncam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A513BC8D-6A7D-D6C5-EEBE-D27CF600D276}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tirdpersoncam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BackgroundMusicManager.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\UI\\Scripts\\BackgroundMusicManager.cs",
+              "RelativeDocumentMoniker": "Assets\\UI\\Scripts\\BackgroundMusicManager.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\UI\\Scripts\\BackgroundMusicManager.cs",
+              "RelativeToolTip": "Assets\\UI\\Scripts\\BackgroundMusicManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T15:32:59.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\UI\\Scripts\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\UI\\Scripts\\MainMenu.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\UI\\Scripts\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\UI\\Scripts\\MainMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T14:40:53.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LevelSelect.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\UI\\Scripts\\LevelSelect.cs",
+              "RelativeDocumentMoniker": "Assets\\UI\\Scripts\\LevelSelect.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\UI\\Scripts\\LevelSelect.cs",
+              "RelativeToolTip": "Assets\\UI\\Scripts\\LevelSelect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T14:49:49.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\UI\\Scripts\\Settings.cs",
+              "RelativeDocumentMoniker": "Assets\\UI\\Scripts\\Settings.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\UI\\Scripts\\Settings.cs",
+              "RelativeToolTip": "Assets\\UI\\Scripts\\Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T14:44:41.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WindMachine.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\WindMachine.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\WindMachine.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\WindMachine.cs",
+              "RelativeToolTip": "Assets\\script\\WindMachine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T09:29:19.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LiftTrigger.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\LiftTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\LiftTrigger.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\LiftTrigger.cs",
+              "RelativeToolTip": "Assets\\script\\LiftTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:04:58.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "rotationOnConditions.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\rotationOnConditions.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\rotationOnConditions.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\rotationOnConditions.cs",
+              "RelativeToolTip": "Assets\\script\\rotationOnConditions.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAQwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:50:25.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\PlayerMovement.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\script\\PlayerMovement.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAwCUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:30:16.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Elavetorconrtol.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\Elavetorconrtol.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\Elavetorconrtol.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\Elavetorconrtol.cs",
+              "RelativeToolTip": "Assets\\script\\Elavetorconrtol.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvxgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:02:10.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TirdPersonCam.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\TirdPersonCam.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\TirdPersonCam.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\TirdPersonCam.cs",
+              "RelativeToolTip": "Assets\\script\\TirdPersonCam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:44:26.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CharacterSwitcher.cs",
+              "DocumentMoniker": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\CharacterSwitcher.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\CharacterSwitcher.cs",
+              "ToolTip": "D:\\Unity_Hub\\GameJam\\Gamejam_Level1\\\u65B0\u5EFA\u6587\u4EF6\u5939 (2)\\Test\\Assets\\script\\CharacterSwitcher.cs",
+              "RelativeToolTip": "Assets\\script\\CharacterSwitcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:55:46.473Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

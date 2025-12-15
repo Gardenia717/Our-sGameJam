@@ -1,0 +1,1034 @@
+Using pre-set license
+Built from '2022.3/china_unity/release' branch; Version is '2022.3.62f2c1 (92e6e6be66dc) revision 9627366'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Professional' Language: 'zh' Physical Memory: 32557 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.62f2c1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+E:/magicball/Level1
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+62137
+Successfully changed project path to: E:/magicball/Level1
+E:/magicball/Level1
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [41472]  Target information:
+
+Player connection [41472]  * "[IP] 10.136.13.163 [Port] 0 [Flags] 2 [Guid] 1710457739 [EditorId] 1710457739 [Version] 1048832 [Id] WindowsEditor(7,User-2025OTPPJY) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [41472]  * "[IP] 26.166.182.215 [Port] 0 [Flags] 2 [Guid] 1710457739 [EditorId] 1710457739 [Version] 1048832 [Id] WindowsEditor(7,User-2025OTPPJY) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [41472]  * "[IP] 192.168.184.1 [Port] 0 [Flags] 2 [Guid] 1710457739 [EditorId] 1710457739 [Version] 1048832 [Id] WindowsEditor(7,User-2025OTPPJY) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [41472]  * "[IP] 192.168.118.1 [Port] 0 [Flags] 2 [Guid] 1710457739 [EditorId] 1710457739 [Version] 1048832 [Id] WindowsEditor(7,User-2025OTPPJY) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [41472] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [41472] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+Refreshing native plugins compatible for Editor in 2.63 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62f2c1 (92e6e6be66dc)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path E:/magicball/Level1/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 5060 Ti (ID=0x2d04)
+    Vendor:   NVIDIA
+    VRAM:     7802 MB
+    Driver:   32.0.15.7688
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56460
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f2c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003414 seconds.
+- Loaded All Assemblies, in  0.278 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.214 seconds
+Domain Reload Profiling: 492ms
+	BeginReloadAssembly (90ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (42ms)
+	LoadAllAssembliesAndSetupDomain (111ms)
+		LoadAssemblies (89ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (110ms)
+			TypeCache.Refresh (108ms)
+				TypeCache.ScanAssembly (95ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (215ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (177ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (123ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.477 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.622 seconds
+Domain Reload Profiling: 1098ms
+	BeginReloadAssembly (115ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (15ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (297ms)
+		LoadAssemblies (222ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (144ms)
+			TypeCache.Refresh (124ms)
+				TypeCache.ScanAssembly (114ms)
+			ScanForSourceGeneratedMonoScriptInfo (13ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (622ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (506ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (432ms)
+			ProcessInitializeOnLoadMethodAttributes (16ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Refreshing native plugins compatible for Editor in 1.59 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3431 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 unused Assets / (128.0 KB). Loaded Objects now: 3900.
+Memory consumption went from 128.3 MB to 128.2 MB.
+Total: 3.835300 ms (FindLiveObjects: 0.249300 ms CreateObjectMapping: 0.149700 ms MarkObjects: 3.292700 ms  DeleteObjects: 0.142100 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 362967.194139 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/H1BlueDay.prefab
+  artifactKey: Guid(ca367213a3b4718488a8d7fdc4680784) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/H1BlueDay.prefab using Guid(ca367213a3b4718488a8d7fdc4680784) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '89c5a519228eaf25cd04e229297424a8') in 0.240297 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 67
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/MallGrayDay.prefab
+  artifactKey: Guid(32e058f3d6d997046a2c094598207ead) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/MallGrayDay.prefab using Guid(32e058f3d6d997046a2c094598207ead) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'eb74ec5531d6b8b8437e5bbf6b462116') in 0.021776 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 67
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/GeneratorGrayNight.prefab
+  artifactKey: Guid(1b02779e38678594fbb5b1e2b354139e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/GeneratorGrayNight.prefab using Guid(1b02779e38678594fbb5b1e2b354139e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd36472d3ad351e18511aa1aa5de930e1') in 0.024085 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/HDBlueNight.prefab
+  artifactKey: Guid(3f2f268ee239fe144be7bb75c754969f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/HDBlueNight.prefab using Guid(3f2f268ee239fe144be7bb75c754969f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1211485b2c7419383daa5043a25ad65e') in 0.018242 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 67
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/CandleRedDay.prefab
+  artifactKey: Guid(6ede840a136395f4b868e88233500e70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/CandleRedDay.prefab using Guid(6ede840a136395f4b868e88233500e70) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '791d87ef469e1eb299b5e0b19700da1a') in 0.018205 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 67
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/MallPurpleDay.prefab
+  artifactKey: Guid(ddf7697123b0ca74eb1b507edfbd885e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/MallPurpleDay.prefab using Guid(ddf7697123b0ca74eb1b507edfbd885e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9db240c102691791f3427fb19b79ffbc') in 0.016629 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 67
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/EmpireBlueNight.prefab
+  artifactKey: Guid(ae1c5d8db39925940955d16adf8fc84c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/EmpireBlueNight.prefab using Guid(ae1c5d8db39925940955d16adf8fc84c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2cda6e72e0d44b69e14bbf8250d40eb4') in 0.017800 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 85
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/MedRedDay.prefab
+  artifactKey: Guid(a3336f4875e7c3d428bcb50fd2c7faa9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/MedRedDay.prefab using Guid(a3336f4875e7c3d428bcb50fd2c7faa9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f57d1fdf2c2fdf09df3b3938b1ae97c9') in 0.016691 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 61
+========================================================================
+Received Import Request.
+  Time since last request: 0.000081 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/H1PurpleNight.prefab
+  artifactKey: Guid(69dd85609bc54d04f80694e975bbe5c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/H1PurpleNight.prefab using Guid(69dd85609bc54d04f80694e975bbe5c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '059a5d02dc373ada79b83e49b605c6c5') in 0.014942 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 67
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/OctagonAquaNight.prefab
+  artifactKey: Guid(773b7c2e75c745345b746f4f5f4093d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/OctagonAquaNight.prefab using Guid(773b7c2e75c745345b746f4f5f4093d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '66c6fba37f7ce7620b5ad2866c1685eb') in 0.015520 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 85
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/GeneratorYellowDay.prefab
+  artifactKey: Guid(271face84f264d54fafae1010ad1f5a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/GeneratorYellowDay.prefab using Guid(271face84f264d54fafae1010ad1f5a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3a93a7be5c0fb677264a4422dce5433d') in 0.011815 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 59
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/EmpireBlueDay.prefab
+  artifactKey: Guid(a11d3bbff8bf4f749ac040546392e1be) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/EmpireBlueDay.prefab using Guid(a11d3bbff8bf4f749ac040546392e1be) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6c54e1a34bd5972253cf0a8ec7664b7b') in 0.013625 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 85
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/SpaceBuildBlueDay.prefab
+  artifactKey: Guid(ea95c0a5896830745bd4a86ad7e76685) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/SpaceBuildBlueDay.prefab using Guid(ea95c0a5896830745bd4a86ad7e76685) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '01f8e02aa759a22be112b8cd9a963c36') in 0.013603 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 67
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/HDLightBlueNight.prefab
+  artifactKey: Guid(80652b162ff8ceb4181ba4ea3bcc4c48) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/HDLightBlueNight.prefab using Guid(80652b162ff8ceb4181ba4ea3bcc4c48) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '634a5b494fe10f91e68d9d96a979c148') in 0.012993 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 67
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/EmpireGrayNight.prefab
+  artifactKey: Guid(c392c2d5771c94648803df3f98f38528) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/EmpireGrayNight.prefab using Guid(c392c2d5771c94648803df3f98f38528) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9cb15d0841b772af412fa46fcb033483') in 0.013788 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 85
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/OctagonBlackDay.prefab
+  artifactKey: Guid(ef8d7ecdc280d684895ebd40cd64acf2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/OctagonBlackDay.prefab using Guid(ef8d7ecdc280d684895ebd40cd64acf2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3dd43ccd695e7e24a0a99b8898fcce50') in 0.013210 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 85
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/SpaceBuildBlueNight.prefab
+  artifactKey: Guid(56e2e7698d74abe4aaf615e864e76dc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/SpaceBuildBlueNight.prefab using Guid(56e2e7698d74abe4aaf615e864e76dc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '640b65102ad02043e7d13682c8ffdcf3') in 0.012688 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 67
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/RocketBlueDay.prefab
+  artifactKey: Guid(6b6d0aa11bcede4459bed22a915d7e25) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/RocketBlueDay.prefab using Guid(6b6d0aa11bcede4459bed22a915d7e25) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c1be24cfcab8cb220c448e40510dd63a') in 0.013382 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 61
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/GeneratorGrayDay.prefab
+  artifactKey: Guid(e410f6b6b0ddc374abe9edfad9bfa773) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/GeneratorGrayDay.prefab using Guid(e410f6b6b0ddc374abe9edfad9bfa773) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b3ba264202dd5184499ab8f4162a5f2c') in 0.013101 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 59
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/GeneratorBlueNight.prefab
+  artifactKey: Guid(aeaae3fd5b6495b4db230d2652d10dc8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Prefabs/GeneratorBlueNight.prefab using Guid(aeaae3fd5b6495b4db230d2652d10dc8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '55d908660374a6ea8cd5e67d2e920786') in 0.013069 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 17.680700 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/ChineseBuilding/ChineseWhiteBlueNight.prefab
+  artifactKey: Guid(6ffb2be60e1911742b9bda07c94d34c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/ChineseBuilding/ChineseWhiteBlueNight.prefab using Guid(6ffb2be60e1911742b9bda07c94d34c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'adfd77cd298eec73407ec557a8352641') in 0.103326 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 49.938028 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Hex/HexDarkGrayDay.prefab
+  artifactKey: Guid(492385fe81a57504cb4e56bcfbf48f68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Hex/HexDarkGrayDay.prefab using Guid(492385fe81a57504cb4e56bcfbf48f68) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ea9fea3e99df62da4f2d2b74f5f3bae5') in 0.068361 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Hex/HexGrayBlueNight.prefab
+  artifactKey: Guid(ee7fd6d12a105714c82e02fa7fb4f8e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Hex/HexGrayBlueNight.prefab using Guid(ee7fd6d12a105714c82e02fa7fb4f8e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '05f657d127e33257e4a3319a42bd7651') in 0.047849 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Hex/HexDarkGrayNight.prefab
+  artifactKey: Guid(372991418a4fee949a9634b2b5b44f22) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Hex/HexDarkGrayNight.prefab using Guid(372991418a4fee949a9634b2b5b44f22) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a35bea4f1aabbba93b99c2c6bf27bf0c') in 0.050921 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Hex/HexWhiteNight.prefab
+  artifactKey: Guid(c2a00c71bbf400e47baf76ef76fa75b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Hex/HexWhiteNight.prefab using Guid(c2a00c71bbf400e47baf76ef76fa75b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'fcdff8154dc6b930232055bfad05da03') in 0.053052 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Hex/HexDarkGrayPurpleDay.prefab
+  artifactKey: Guid(de458a5a1d4259544a32e1db09a39549) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Hex/HexDarkGrayPurpleDay.prefab using Guid(de458a5a1d4259544a32e1db09a39549) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '79735669be739723ea1253a2568f8ea5') in 0.051130 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 40.758631 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/TrisStand/TrisStandPink.prefab
+  artifactKey: Guid(3a2e8bef27db76e40ab36e8aa508e5f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/TrisStand/TrisStandPink.prefab using Guid(3a2e8bef27db76e40ab36e8aa508e5f8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e2047052d4cd9e4a671afc06b5c66b3f') in 0.054005 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/TrisStand/TrisStandYellow.prefab
+  artifactKey: Guid(de9895e5d10d3444897ddabe1fd81fd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/TrisStand/TrisStandYellow.prefab using Guid(de9895e5d10d3444897ddabe1fd81fd2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '62a447fd91d3a2cf1d7fffe0e1f2a325') in 0.059036 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 8.076848 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Tris/TrisGrayNight.prefab
+  artifactKey: Guid(dc7b86edf5709b448ae35c82ff6a2b4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Tris/TrisGrayNight.prefab using Guid(dc7b86edf5709b448ae35c82ff6a2b4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '88cefefafbf8a2e75626408cf9b9b05d') in 0.096091 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 28.466981 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Tree/TreeOrange.prefab
+  artifactKey: Guid(f3a95d89d3f167c47bd7a280e10590cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Tree/TreeOrange.prefab using Guid(f3a95d89d3f167c47bd7a280e10590cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3ec740a12200dbb70de3cf724b91e08b') in 0.039128 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Tree/TreeRed.prefab
+  artifactKey: Guid(37466ce8937e35446aaf0553b2d4fb20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Tree/TreeRed.prefab using Guid(37466ce8937e35446aaf0553b2d4fb20) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ba39773180b4611139d9612469b064c9') in 0.038925 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Tree/TreeYellow.prefab
+  artifactKey: Guid(13588eb30ded0b642ae0d47f8fbf2a7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Tree/TreeYellow.prefab using Guid(13588eb30ded0b642ae0d47f8fbf2a7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2c13e63b0a8ba95c8d647790c85724ee') in 0.037774 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Tree/TreeStandAqua.prefab
+  artifactKey: Guid(a7f4b451549167d4fa4909e5b4063880) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Tree/TreeStandAqua.prefab using Guid(a7f4b451549167d4fa4909e5b4063880) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f446d602bb588dc9f2b8d048c9ff4e2c') in 0.026536 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 11.826195 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Tower/TowerBlackNight.prefab
+  artifactKey: Guid(8786181d2958c454da29415a11c95586) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Tower/TowerBlackNight.prefab using Guid(8786181d2958c454da29415a11c95586) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b82c35e1cd4a3dd456063eb246032ea6') in 0.097125 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Tower/TowerBlueRedNight.prefab
+  artifactKey: Guid(05ae2ae3b89237a47b4c904846035929) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Tower/TowerBlueRedNight.prefab using Guid(05ae2ae3b89237a47b4c904846035929) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '947346e4780e352639f82bc608f351b2') in 0.052332 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 49.187849 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/StreetLights/CarTraficBrownGreen.prefab
+  artifactKey: Guid(18f650e25740a3a4088df3ba174123be) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/StreetLights/CarTraficBrownGreen.prefab using Guid(18f650e25740a3a4088df3ba174123be) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5ae66f5992f5ae096406db5da7212929') in 0.038701 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/StreetLights/StreetLightSilver.prefab
+  artifactKey: Guid(254338f63e82a5245a592d874bfd2934) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/StreetLights/StreetLightSilver.prefab using Guid(254338f63e82a5245a592d874bfd2934) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '361d8385b366bf37f9d01aa3e8689c14') in 0.014950 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/StreetLights/CarTraficBrownRed.prefab
+  artifactKey: Guid(b92b4d7e42a641b43aa862ca3ed44482) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/StreetLights/CarTraficBrownRed.prefab using Guid(b92b4d7e42a641b43aa862ca3ed44482) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e5d158f831c7d2861be6142ad73a75c7') in 0.011286 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/StreetLights/PeopleTraficBlackGreen.prefab
+  artifactKey: Guid(ef082f0abb1ae144db125520715fe29d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/StreetLights/PeopleTraficBlackGreen.prefab using Guid(ef082f0abb1ae144db125520715fe29d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '06fb7df436f95c9404d0458837991664') in 0.018680 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time since last request: 5.294672 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/SpaceBuildStand/SpaceBuildStandOrange.prefab
+  artifactKey: Guid(f260a184d4af48b458d5b2e5c63ffd76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/SpaceBuildStand/SpaceBuildStandOrange.prefab using Guid(f260a184d4af48b458d5b2e5c63ffd76) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '54a3518db26793ef4b44853a4c319b77') in 0.064127 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/SpaceBuildStand/SpaceBuildStandRed.prefab
+  artifactKey: Guid(94c499a9966978b49a4820c5d3edfb4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/SpaceBuildStand/SpaceBuildStandRed.prefab using Guid(94c499a9966978b49a4820c5d3edfb4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '48f1756c07170476f014e1834c31842e') in 0.047903 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 5.324498 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/SpaceBuild/SpaceBuildGrayOrangeNight.prefab
+  artifactKey: Guid(35afd3d039d79864ba12d6ef82d29555) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/SpaceBuild/SpaceBuildGrayOrangeNight.prefab using Guid(35afd3d039d79864ba12d6ef82d29555) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '472e7e224af4167977a1f3ee22f49ef2') in 0.091640 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/SpaceBuild/SpaceBuildWhiteBlueNight.prefab
+  artifactKey: Guid(ba7a211ac8af33c46b0f34063cdf528e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/SpaceBuild/SpaceBuildWhiteBlueNight.prefab using Guid(ba7a211ac8af33c46b0f34063cdf528e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0e99623b9b3e041b154d827704d7603f') in 0.043581 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 496.710057 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Assets/Bench/Model/Bench_8m.fbx
+  artifactKey: Guid(b10541b3ee7768042b5500e577b861b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Assets/Bench/Model/Bench_8m.fbx using Guid(b10541b3ee7768042b5500e577b861b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '92984f66c9e7f0399291844f676ff059') in 0.032516 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 30.885505 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Assets/StreetLights/Models/TraficLightCar.fbx
+  artifactKey: Guid(74744cc0e186dd744a57f1ed3e7a02ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Assets/StreetLights/Models/TraficLightCar.fbx using Guid(74744cc0e186dd744a57f1ed3e7a02ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '94fb701b114734c8a964251ecfd65b98') in 0.032010 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 129.139241 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Empire/EmpireBlackAquaNight.prefab
+  artifactKey: Guid(75bc60d34b4d4be4e8ef56c69f2be9a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Empire/EmpireBlackAquaNight.prefab using Guid(75bc60d34b4d4be4e8ef56c69f2be9a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd003a99439b55bf8c320b26f5dcf9010') in 0.065126 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Empire/EmpireGrayPurpleNight.prefab
+  artifactKey: Guid(f91622869db8eeb47ad44dbb4771e471) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Empire/EmpireGrayPurpleNight.prefab using Guid(f91622869db8eeb47ad44dbb4771e471) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1106a6231a67839a4abf90a5183c744d') in 0.042609 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Empire/EmpireWhiteRedNight.prefab
+  artifactKey: Guid(52e7a1e37e8a5c949a46f37139684ee4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Empire/EmpireWhiteRedNight.prefab using Guid(52e7a1e37e8a5c949a46f37139684ee4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e207fe2f9b4afbeef5c013224811aabd') in 0.042029 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 41.653807 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Fridge/FridgeWhiteBlueDay.prefab
+  artifactKey: Guid(7cc782440c602484184c78e4f73342fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Fridge/FridgeWhiteBlueDay.prefab using Guid(7cc782440c602484184c78e4f73342fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5ae2c3f54cb4f79b67b006739ee6ac79') in 0.052222 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 33.679065 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/HD/HDBlackWhiteNight.prefab
+  artifactKey: Guid(34aa9c666c6430546a593b29d5f1847b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/HD/HDBlackWhiteNight.prefab using Guid(34aa9c666c6430546a593b29d5f1847b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd33a7a2ede09c8697a39c266eae3c64c') in 0.073641 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/HD/HDGrayBronzeDay.prefab
+  artifactKey: Guid(7958859f671aae34db3c6130cf707bb2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/HD/HDGrayBronzeDay.prefab using Guid(7958859f671aae34db3c6130cf707bb2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ec88a32b0cd1e91d0b339ab9e2929142') in 0.050073 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/HD/HDSilverBlueDay.prefab
+  artifactKey: Guid(5ce208c989ee4ec44871fe989235aa19) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/HD/HDSilverBlueDay.prefab using Guid(5ce208c989ee4ec44871fe989235aa19) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'db26436853e129c43ea39bc8e4ae08b1') in 0.050240 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/HD/HDGoldRedNight.prefab
+  artifactKey: Guid(69b05b9999d736b4ca1ca74374cd5d78) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/HD/HDGoldRedNight.prefab using Guid(69b05b9999d736b4ca1ca74374cd5d78) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '02ee8a9d16f9dc6212753b052f8a38b2') in 0.047936 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 28.810477 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/IceCube/IceCubeBlackBlueNight.prefab
+  artifactKey: Guid(c666f832a8d702546b4ce95b6dcbd764) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/IceCube/IceCubeBlackBlueNight.prefab using Guid(c666f832a8d702546b4ce95b6dcbd764) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '35a69122256fe37888bd19ed806642a2') in 0.060454 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/IceCube/IceCubeWhiteBronzeNight.prefab
+  artifactKey: Guid(0866d2c8a43ca1d45a2da91e6e748d8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/IceCube/IceCubeWhiteBronzeNight.prefab using Guid(0866d2c8a43ca1d45a2da91e6e748d8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '10fcc5168576d69f7e3791f41388f145') in 0.042169 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 63.568141 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Mitiko
+  artifactKey: Guid(c34832b0d9dc5a3409cc6ad29d38323d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Mitiko using Guid(c34832b0d9dc5a3409cc6ad29d38323d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '06a024e7733affce2e52b63ce8cc5033') in 0.000838 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.058819 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Mitiko/MitikoBlackRedDay.prefab
+  artifactKey: Guid(b37b81fa0bcbce7479361627b5f7a719) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Mitiko/MitikoBlackRedDay.prefab using Guid(b37b81fa0bcbce7479361627b5f7a719) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'fa4a086a265a73582d4512efbd934f66') in 0.089306 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Mitiko/MitikoWhiteBlueDay.prefab
+  artifactKey: Guid(256670bc6887b3848abb75b3d1fb5f1a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Mitiko/MitikoWhiteBlueDay.prefab using Guid(256670bc6887b3848abb75b3d1fb5f1a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '98252cad95183b84ff8f592a9064b371') in 0.048887 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 15.639616 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Roads
+  artifactKey: Guid(8c1a320bcfb28cc4f87d7fb3073d13c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Roads using Guid(8c1a320bcfb28cc4f87d7fb3073d13c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '514b867d1e4e5406fde482b7e64393c1') in 0.000495 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.038799 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Roads/1RoadBlue.prefab
+  artifactKey: Guid(015b782f5b4fb8742ad244577cb87c2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Roads/1RoadBlue.prefab using Guid(015b782f5b4fb8742ad244577cb87c2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4dea298add3c38ca7a9c5554c278d0bf') in 0.001852 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Roads/2RoadBlue.prefab
+  artifactKey: Guid(d6a39e507507b1641b817d1b759d042a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Roads/2RoadBlue.prefab using Guid(d6a39e507507b1641b817d1b759d042a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5c901e8a04239de85390b3713ce6b803') in 0.001646 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Roads/3RoadYellow.prefab
+  artifactKey: Guid(dcddc7800a609184cbc30c059f6cf7f7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Roads/3RoadYellow.prefab using Guid(dcddc7800a609184cbc30c059f6cf7f7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '84b1bf51902ee63c435d0d5c7084b568') in 0.005007 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.003900 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Roads/4RoadBlue.prefab
+  artifactKey: Guid(49aea4422a0829547a1bf92d84305bc3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Roads/4RoadBlue.prefab using Guid(49aea4422a0829547a1bf92d84305bc3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '39d233531b5a35c3b97396ba16f53ce4') in 0.004417 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 6.743978 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Rocket
+  artifactKey: Guid(1803397bd30c4ad43b4e3b035f76bd69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Rocket using Guid(1803397bd30c4ad43b4e3b035f76bd69) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c57462c499238d43b4c965e852ccbf24') in 0.000614 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.069384 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Rocket/RocketAquaDay.prefab
+  artifactKey: Guid(9ce04ec9e1b25864d8c9f0dae71bc5de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Rocket/RocketAquaDay.prefab using Guid(9ce04ec9e1b25864d8c9f0dae71bc5de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '178202e5195874b72055c300f411988e') in 0.101097 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Materials/Sci-Fi Buildings/Prefabs/Rocket/RocketGrayWhiteDay.prefab
+  artifactKey: Guid(9ed84848dc52edf45a70058b8ce1ae5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Sci-Fi Buildings/Prefabs/Rocket/RocketGrayWhiteDay.prefab using Guid(9ed84848dc52edf45a70058b8ce1ae5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '20d5d4bdcfa8244b628468401b084f77') in 0.044693 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 89.352449 seconds.
+  path: Assets/Materials/Roads.prefab
+  artifactKey: Guid(fc38434b8f0311b48aaca117c369eb67) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Roads.prefab using Guid(fc38434b8f0311b48aaca117c369eb67) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e484c75ce5359cb5bc389ba05c062cd1') in 0.406400 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1068
+========================================================================
+Received Import Request.
+  Time since last request: 8.064170 seconds.
+  path: Assets/Roads Variant.prefab
+  artifactKey: Guid(a7863b7fbc1202e45b07893c68601357) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Roads Variant.prefab using Guid(a7863b7fbc1202e45b07893c68601357) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b0035141844748d7ab9d9bb965d906af') in 0.453805 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1609
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.306 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.688 seconds
+Domain Reload Profiling: 993ms
+	BeginReloadAssembly (123ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (126ms)
+		LoadAssemblies (177ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (11ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (688ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (448ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (46ms)
+			ProcessInitializeOnLoadAttributes (373ms)
+			ProcessInitializeOnLoadMethodAttributes (15ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 1.62 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3422 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (98.8 KB). Loaded Objects now: 3928.
+Memory consumption went from 132.8 MB to 132.7 MB.
+Total: 3.829200 ms (FindLiveObjects: 0.258600 ms CreateObjectMapping: 0.176200 ms MarkObjects: 3.326400 ms  DeleteObjects: 0.066100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 73.648780 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Assets
+  artifactKey: Guid(d24ce3d22627a9b4695ab0d08bb92d0d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Assets using Guid(d24ce3d22627a9b4695ab0d08bb92d0d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6654a1f48cae2266194ad79eec52e0f3') in 0.003756 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.086561 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Assets/Candle
+  artifactKey: Guid(813c9a6ec1ac7c64a9094cb5f1519749) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Assets/Candle using Guid(813c9a6ec1ac7c64a9094cb5f1519749) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '12401f056db01d034d47573c7488f88f') in 0.000552 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.604602 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Assets/Candle/Textures
+  artifactKey: Guid(eff11cfbb5c8e0f4f9c2f696e09bccf9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Assets/Candle/Textures using Guid(eff11cfbb5c8e0f4f9c2f696e09bccf9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '025362e48e7e2ccee0244778f88e36ee') in 0.000565 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.725724 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Assets/Candle/Model
+  artifactKey: Guid(0af2034340c24774881f899ca1ee078e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Assets/Candle/Model using Guid(0af2034340c24774881f899ca1ee078e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5dc7e0766a75ef5c1c617b997758366e') in 0.000483 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.097837 seconds.
+  path: Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Assets/Candle/Model/Candle.fbx
+  artifactKey: Guid(9b75e67d4f0533748b8a0ead913a4e29) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Low_Poly_Sci-Fi_Buildings/Low_Poly_Sci-Fi_Buildings_Pack/Assets/Candle/Model/Candle.fbx using Guid(9b75e67d4f0533748b8a0ead913a4e29) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4e46f546982f1fb51df7834f92357c40') in 0.064301 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.294 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.725 seconds
+Domain Reload Profiling: 1019ms
+	BeginReloadAssembly (113ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (22ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (131ms)
+		LoadAssemblies (181ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (12ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (726ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (454ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (45ms)
+			ProcessInitializeOnLoadAttributes (379ms)
+			ProcessInitializeOnLoadMethodAttributes (17ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 1.84 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3422 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (98.8 KB). Loaded Objects now: 3944.
+Memory consumption went from 132.8 MB to 132.7 MB.
+Total: 3.722900 ms (FindLiveObjects: 0.229200 ms CreateObjectMapping: 0.190300 ms MarkObjects: 3.237700 ms  DeleteObjects: 0.063700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
