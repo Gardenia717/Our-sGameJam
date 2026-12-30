@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class LevelSelect : MonoBehaviour
 {
-   public void OnBackButtonClicked()
+    public void OnBackButtonClicked()
     {
         SceneManager.LoadScene("MainMenuScene");
     }
@@ -15,10 +15,10 @@ public class LevelSelect : MonoBehaviour
     }
     public void OnLevel2ButtonClicked()
     {
-       
+        SceneManager.LoadScene("Level2");
     }
     public void OnLevel3ButtonClicked()
     {
-        
+        // 第三关场景还没做，选关界面里的 Level3 按钮已经设为不可点击
     }
 }
