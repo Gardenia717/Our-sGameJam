@@ -72,11 +72,28 @@ public class FinishManager : MonoBehaviour
     public void OnNextLevelButtonClicked()
     {
         Time.timeScale = 1f;
-        if (!string.IsNullOrEmpty(nextSceneName) && Application.CanStreamedLevelBeLoaded(nextSceneName))
+        if (string.IsNullOrEmpty(nextSceneName))
+        {
+            SceneManager.LoadScene(fallbackSceneName);
+            return;
+        }
+
+        int buildIndex = SceneUtility.GetBuildIndexByScenePath("Assets/Scenes/" + nextSceneName + ".unity");
+        bool canLoad = Application.CanStreamedLevelBeLoaded(nextSceneName);
+        Debug.Log("[FinishManager] 点击“下一关”: 目标场景=" + nextSceneName + " buildIndex=" + buildIndex + " canLoad=" + canLoad);
+
+        if (buildIndex >= 0)
+        {
+            SceneManager.LoadScene(buildIndex);
+            return;
+        }
+        if (canLoad)
         {
             SceneManager.LoadScene(nextSceneName);
             return;
         }
+
+        Debug.LogWarning("[FinishManager] 无法加载 " + nextSceneName + "：它不在当前 Build Settings 里。请到 File > Build Settings 确认场景列表里有 " + nextSceneName + "（如果是编辑器开着时改的，重启 Unity 编辑器再试）。");
         SceneManager.LoadScene(fallbackSceneName);
     }
 
